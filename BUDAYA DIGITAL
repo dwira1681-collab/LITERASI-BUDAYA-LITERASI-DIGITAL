@@ -1,0 +1,954 @@
+# 1. Buat folder lokal
+mkdir malang-heritage-explorer
+cd malang-heritage-explorer
+
+# 2. Initialize git
+git init
+git config user.name "Dwi Rahayu"
+git config user.email "dwira@example.com"
+
+# 3. Buat file-file <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malang Heritage Explorer - Menjelajahi Budaya Malang</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                🏛️ Malang Heritage
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="pages/peta-budaya.html">Peta Budaya</a></li>
+                <li><a href="pages/eksplorasi-budaya.html">Eksplorasi</a></li>
+                <li><a href="pages/kuiz.html">Kuiz</a></li>
+                <li><a href="pages/profil.html">Profil</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Malang Heritage Explorer</h1>
+                <p class="hero-subtitle">Menjelajahi Budaya dalam Ruang Digital</p>
+                
+                <div class="hero-badges">
+                    <span class="badge">📚 Literasi Digital</span>
+                    <span class="badge">🎭 Literasi Budaya</span>
+                </div>
+
+                <div class="hero-advisor">
+                    <p><strong>Pembimbing:</strong> Dr. Dra. Lilik Wahyuni, M.Pd</p>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="pages/eksplorasi-budaya.html" class="btn btn-primary">Mulai Jelajahi</a>
+                    <a href="pages/profil.html" class="btn btn-secondary">Tentang Kami</a>
+                </div>
+            </div>
+
+            <div class="hero-animation">
+                <div class="floating-object mask">🎭</div>
+                <div class="floating-object food" style="animation-delay: 0.5s">🍜</div>
+                <div class="floating-object apple" style="animation-delay: 1s">🍎</div>
+                <div class="floating-object sparkle" style="animation-delay: 1.5s">✨</div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll untuk lanjut</span>
+            <div class="arrow-down"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Fitur Unggulan</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🗺️</div>
+                <h3>Peta Budaya</h3>
+                <p>Jelajahi budaya Malang Raya dari Kota Malang, Kabupaten Malang, hingga Kota Batu secara interaktif.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎭</div>
+                <h3>Eksplorasi Budaya</h3>
+                <p>Pelajari pakaian adat, tradisi, seni, makanan khas, dan bahasa walikan Malang.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🧠</div>
+                <h3>Kuiz Interaktif</h3>
+                <p>Uji pemahaman Anda tentang budaya Malang melalui kuiz yang seru dan edukatif.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <h3>Tentang Kami</h3>
+                <p>Kenali mahasiswa Pendidikan Bahasa dan Sastra Indonesia di balik proyek ini.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="about-content">
+            <h2>Tentang Proyek Ini</h2>
+            <p>
+                <strong>Malang Heritage Explorer</strong> adalah sebuah website interaktif yang dirancang sebagai luaran proyek literasi digital 
+                oleh mahasiswa Pendidikan Bahasa dan Sastra Indonesia, Fakultas Ilmu Budaya, Universitas Brawijaya.
+            </p>
+            <p>
+                Proyek ini bertujuan untuk melestarikan dan mempromosikan warisan budaya Malang Raya melalui medium digital yang interaktif 
+                dan menarik bagi generasi muda.
+            </p>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <h4>5</h4>
+                    <p>Halaman Interaktif</p>
+                </div>
+                <div class="stat-item">
+                    <h4>50+</h4>
+                    <p>Konten Budaya</p>
+                </div>
+                <div class="stat-item">
+                    <h4>100%</h4>
+                    <p>Responsif</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Malang Heritage Explorer. Semua hak dilindungi.</p>
+            <p>Universitas Brawijaya | Fakultas Ilmu Budaya | Pendidikan Bahasa dan Sastra Indonesia</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+# Buat struktur folder
+mkdir -p css js pages assets/{images,sounds}
+
+# 4. Buat file index.html
+cat > index.html << 'EOF'
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peta Budaya Malang - Heritage Explorer</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                🏛️ Malang Heritage
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="peta-budaya.html" class="active">Peta Budaya</a></li>
+                <li><a href="eksplorasi-budaya.html">Eksplorasi</a></li>
+                <li><a href="kuiz.html">Kuiz</a></li>
+                <li><a href="profil.html">Profil</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>🗺️ Peta Budaya Malang Raya</h1>
+        <p>Klik pada wilayah untuk mengetahui budaya lokal</p>
+    </section>
+
+    <!-- Interactive Map Section -->
+    <section class="map-section">
+        <div class="map-container">
+            <svg class="malang-map" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                <!-- Kota Malang -->
+                <g class="region" data-region="kota-malang" id="kota-malang">
+                    <circle cx="300" cy="250" r="80" class="region-shape"/>
+                    <text x="300" y="260" class="region-label">Kota Malang</text>
+                </g>
+
+                <!-- Kabupaten Malang -->
+                <g class="region" data-region="kabupaten-malang" id="kabupaten-malang">
+                    <ellipse cx="450" cy="350" rx="120" ry="100" class="region-shape"/>
+                    <text x="450" y="360" class="region-label">Kabupaten Malang</text>
+                </g>
+
+                <!-- Kota Batu -->
+                <g class="region" data-region="kota-batu" id="kota-batu">
+                    <circle cx="250" cy="420" r="60" class="region-shape"/>
+                    <text x="250" y="430" class="region-label">Kota Batu</text>
+                </g>
+            </svg>
+        </div>
+
+        <!-- Info Box -->
+        <div class="info-box">
+            <div class="info-content">
+                <h3 id="info-title">Pilih Wilayah untuk Melihat Info</h3>
+                <p id="info-description">Klik salah satu wilayah di peta di sebelah kiri untuk mengetahui lebih lanjut tentang budaya lokal.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal untuk Info Lengkap -->
+    <div id="regionModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Malang Heritage Explorer. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        // Data untuk setiap wilayah
+        const regionData = {
+            'kota-malang': {
+                title: '🏙️ Kota Malang',
+                description: 'Kota Malang dikenal sebagai kota budaya dengan warisan seni yang kaya.',
+                details: `
+                    <h4>Budaya Kota Malang:</h4>
+                    <ul>
+                        <li><strong>Topeng Malangan:</strong> Seni pertunjukan tradisional dengan topeng kayu yang indah</li>
+                        <li><strong>Tari Topeng:</strong> Tarian tradisional yang menceritakan kisah-kisah rakyat</li>
+                        <li><strong>Bakso Malang:</strong> Makanan khas yang terkenal di seluruh Indonesia</li>
+                        <li><strong>Arsitektur Kolonial:</strong> Bangunan-bangunan bersejarah dari era Dutch East Indies</li>
+                    </ul>
+                    <p><strong>Ciri Khas:</strong> Kota dengan warisan budaya yang kuat, terutama dalam seni pertunjukan dan kuliner.</p>
+                `
+            },
+            'kabupaten-malang': {
+                title: '🌾 Kabupaten Malang',
+                description: 'Kabupaten Malang terkenal dengan kerajinan tradisional dan pertanian yang subur.',
+                details: `
+                    <h4>Budaya Kabupaten Malang:</h4>
+                    <ul>
+                        <li><strong>Kerajinan Batik:</strong> Batik lokal dengan motif khas dari desa-desa tradisional</li>
+                        <li><strong>Anyaman Bambu:</strong> Kerajinan tangan yang indah dan bernilai tinggi</li>
+                        <li><strong>Perkebunan Apel:</strong> Daerah penghasil apel terbaik di Indonesia</li>
+                        <li><strong>Wisata Alam:</strong> Pegunungan dan air terjun yang menakjubkan</li>
+                    </ul>
+                    <p><strong>Ciri Khas:</strong> Daerah agraris dengan warisan kerajinan tradisional yang masih lestari.</p>
+                `
+            },
+            'kota-batu': {
+                title: '🍎 Kota Batu',
+                description: 'Kota Batu dikenal sebagai pusat agrowisata dan penghasil apel terbaik.',
+                details: `
+                    <h4>Budaya Kota Batu:</h4>
+                    <ul>
+                        <li><strong>Apel Batu:</strong> Buah apel berkualitas tinggi yang terkenal di seluruh dunia</li>
+                        <li><strong>Agrowisata:</strong> Destinasi wisata pertanian yang edukatif</li>
+                        <li><strong>Kuliner Lokal:</strong> Berbagai makanan berbahan apel (selai, jus, hingga dodol apel)</li>
+                        <li><strong>Seni Rakyat:</strong> Pertunjukan musik dan tari yang tetap menjaga tradisi</li>
+                    </ul>
+                    <p><strong>Ciri Khas:</strong> Kota modern dengan potensi agrowisata yang menjadi daya tarik utama.</p>
+                `
+            }
+        };
+
+        // Event listener untuk region
+        document.querySelectorAll('.region').forEach(region => {
+            region.addEventListener('click', function(e) {
+                const regionId = this.getAttribute('data-region');
+                const data = regionData[regionId];
+                
+                // Update info box
+                document.getElementById('info-title').textContent = data.title;
+                document.getElementById('info-description').textContent = data.description;
+                
+                // Update modal
+                document.getElementById('modalTitle').textContent = data.title;
+                document.getElementById('modalBody').innerHTML = data.details;
+                document.getElementById('regionModal').style.display = 'block';
+                
+                // Highlight region
+                document.querySelectorAll('.region').forEach(r => r.classList.remove('active'));
+                this.classList.add('active');
+                
+                e.stopPropagation();
+            });
+
+            region.addEventListener('mouseenter', function() {
+                this.classList.add('hover');
+            });
+
+            region.addEventListener('mouseleave', function() {
+                this.classList.remove('hover');
+            });
+        });
+
+        // Close modal
+        document.querySelector('.close').addEventListener('click', function() {
+            document.getElementById('regionModal').style.display = 'none';
+        });
+
+        window.addEventListener('click', function(e) {
+            const modal = document.getElementById('regionModal');
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
+EOF
+
+# 5. Lakukan untuk semua file lainnya
+cat > css/style.css << 'EOF'
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eksplorasi Budaya - Heritage Explorer</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                🏛️ Malang Heritage
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="peta-budaya.html">Peta Budaya</a></li>
+                <li><a href="eksplorasi-budaya.html" class="active">Eksplorasi</a></li>
+                <li><a href="kuiz.html">Kuiz</a></li>
+                <li><a href="profil.html">Profil</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>🎭 Eksplorasi Budaya Malang</h1>
+        <p>Flip card untuk melihat informasi lengkap</p>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="filter-section">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="pakaian">👔 Pakaian Adat</button>
+        <button class="filter-btn" data-filter="tradisi">🎊 Tradisi</button>
+        <button class="filter-btn" data-filter="seni">🎭 Seni</button>
+        <button class="filter-btn" data-filter="makanan">🍜 Makanan Khas</button>
+        <button class="filter-btn" data-filter="bahasa">💬 Bahasa Walikan</button>
+    </section>
+
+    <!-- Flip Cards Section -->
+    <section class="cards-section">
+        <div class="cards-container">
+            <!-- Card 1: Pakaian Adat -->
+            <div class="flip-card" data-category="pakaian">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">👔</div>
+                        <h3>Pakaian Adat</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Pakaian Adat Malang</h3>
+                        <p>Pakaian adat Malang menggabungkan elemen Jawa dengan sentuhan lokal yang unik. Pria mengenakan batik dengan sarung, sementara wanita mengenakan kebaya dengan kain batik. Warna-warna cerah dan motif tradisional menjadi ciri khasnya.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Topeng Malangan -->
+            <div class="flip-card" data-category="seni">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">🎭</div>
+                        <h3>Topeng Malangan</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Topeng Malangan</h3>
+                        <p>Topeng Malangan adalah topeng kayu yang diukir dan dicat dengan indah, digunakan dalam pertunjukan tari tradisional. Setiap topeng mewakili karakter berbeda seperti pahlawan, pelawak, atau tokoh mitologi. Warisan budaya ini telah berusia lebih dari 1000 tahun.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Tari Topeng -->
+            <div class="flip-card" data-category="tradisi">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">💃</div>
+                        <h3>Tari Topeng</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Tari Topeng Malang</h3>
+                        <p>Tari Topeng adalah pertunjukan tari tradisional yang menggabungkan gerakan dinamis dengan musik gamelan. Penari menceritakan kisah-kisah dari cerita rakyat atau pewayangan sambil mengenakan topeng kayu. Pertunjukan ini biasanya dilakukan dalam acara-acara adat.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Bakso Malang -->
+            <div class="flip-card" data-category="makanan">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">🍜</div>
+                        <h3>Bakso Malang</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Bakso Malang - Kuliner Legendaris</h3>
+                        <p>Bakso Malang adalah sup bakso daging sapi yang gurih dan nikmat, menjadi makanan khas yang terkenal di seluruh Indonesia. Dibuat dengan resep turun-temurun yang menggunakan bumbu-bumbu pilihan. Biasanya disajikan dengan mi, sayuran, dan kuah yang sedap.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5: Apel Batu -->
+            <div class="flip-card" data-category="makanan">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">🍎</div>
+                        <h3>Apel Batu</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Apel Batu - Buah Premium</h3>
+                        <p>Apel Batu adalah varietas apel berkualitas tinggi yang dihasilkan dari perkebunan di Kota Batu. Buah ini terkenal karena rasa manis, tekstur renyah, dan daya tahan yang baik. Apel Batu telah diekspor ke berbagai negara dan menjadi kebanggaan daerah.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6: Bahasa Walikan -->
+            <div class="flip-card" data-category="bahasa">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">💬</div>
+                        <h3>Bahasa Walikan</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Bahasa Walikan Malang</h3>
+                        <p>Bahasa Walikan adalah dialek lokal Malang yang unik, di mana kata-kata diucapkan dengan cara yang terbalik atau dimodifikasi. Contoh: "Malang" menjadi "Gnalem", "Jalan" menjadi "Nalaj". Bahasa ini mencerminkan kreativitas dan keunikan budaya lokal Malang.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 7: Kerajinan Anyaman -->
+            <div class="flip-card" data-category="seni">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">🧺</div>
+                        <h3>Kerajinan Anyaman</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Kerajinan Anyaman Bambu</h3>
+                        <p>Kerajinan anyaman bambu dari Malang adalah produk kerajinan tangan yang indah dan bernilai tinggi. Dibuat dengan teknik tradisional yang telah diwariskan turun-temurun, menghasilkan berbagai produk seperti tas, keranjang, dan hiasan rumah yang unik dan fungsional.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 8: Batik Malang -->
+            <div class="flip-card" data-category="seni">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">🎨</div>
+                        <h3>Batik Malang</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Batik Lokal Malang</h3>
+                        <p>Batik Malang memiliki motif khas yang terinspirasi dari alam dan tradisi lokal. Warna-warna yang digunakan biasanya coklat, hijau, dan krem yang mencerminkan nuansa budaya Jawa Timur. Setiap motif memiliki makna dan cerita tersendiri yang dalam.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Malang Heritage Explorer. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        // Filter functionality
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const filter = this.getAttribute('data-filter');
+                
+                // Update active button
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Filter cards
+                document.querySelectorAll('.flip-card').forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                        setTimeout(() => card.classList.add('show'), 10);
+                    } else {
+                        card.classList.remove('show');
+                        setTimeout(() => card.style.display = 'none', 300);
+                    }
+                });
+            });
+        });
+
+        // Flip card functionality
+        document.querySelectorAll('.flip-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                // Cegah flip saat card ditampilkan
+                if (this.style.display !== 'none') {
+                    this.classList.toggle('flipped');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+EOF
+
+cat > js/script.js << 'EOF'
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuiz Budaya Malang - Heritage Explorer</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                🏛️ Malang Heritage
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="peta-budaya.html">Peta Budaya</a></li>
+                <li><a href="eksplorasi-budaya.html">Eksplorasi</a></li>
+                <li><a href="kuiz.html" class="active">Kuiz</a></li>
+                <li><a href="profil.html">Profil</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>🧠 Kuiz Budaya Malang</h1>
+        <p>Uji pengetahuanmu tentang budaya Malang</p>
+    </section>
+
+    <!-- Quiz Container -->
+    <section class="quiz-section">
+        <div class="quiz-container" id="quizContainer">
+            <!-- Quiz akan di-generate oleh JavaScript -->
+        </div>
+    </section>
+
+    <!-- Result Modal -->
+    <div id="resultModal" class="modal">
+        <div class="modal-content result-modal">
+            <h2 id="resultTitle"></h2>
+            <div class="result-score">
+                <div class="score-circle">
+                    <div class="score-number" id="finalScore"></div>
+                    <p>dari 5</p>
+                </div>
+            </div>
+            <p id="resultMessage"></p>
+            <button class="btn btn-primary" onclick="location.reload()">Ulangi Kuiz</button>
+            <a href="profil.html" class="btn btn-secondary">Kembali ke Beranda</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Malang Heritage Explorer. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        const quizData = [
+            {
+                question: "Apa nama topeng tradisional yang berasal dari Malang?",
+                options: ["Topeng Cirebon", "Topeng Malangan", "Topeng Bali", "Topeng Sunda"],
+                correct: 1,
+                explanation: "Topeng Malangan adalah topeng kayu yang diukir dan dicat dengan indah, digunakan dalam pertunjukan tari tradisional Malang."
+            },
+            {
+                question: "Makanan khas Malang yang paling terkenal adalah?",
+                options: ["Gado-gado", "Bakso Malang", "Perkedel", "Lumpia"],
+                correct: 1,
+                explanation: "Bakso Malang adalah sup bakso daging sapi yang gurih dan nikmat, menjadi makanan khas yang terkenal di seluruh Indonesia."
+            },
+            {
+                question: "Kota mana yang terkenal dengan penghasil apel terbaik?",
+                options: ["Kota Malang", "Kabupaten Malang", "Kota Batu", "Surabaya"],
+                correct: 2,
+                explanation: "Kota Batu adalah pusat penghasil apel berkualitas tinggi yang terkenal di seluruh dunia dengan rasa manis dan tekstur renyah."
+            },
+            {
+                question: "Bahasa lokal Malang yang unik disebut?",
+                options: ["Bahasa Jawa", "Bahasa Walikan", "Bahasa Madura", "Bahasa Sundawi"],
+                correct: 1,
+                explanation: "Bahasa Walikan adalah dialek lokal Malang yang unik di mana kata-kata diucapkan dengan cara yang terbalik atau dimodifikasi."
+            },
+            {
+                question: "Pertunjukan tari tradisional Malang yang menggunakan topeng disebut?",
+                options: ["Tari Beksan", "Tari Topeng", "Tari Ledek", "Tari Serimpi"],
+                correct: 1,
+                explanation: "Tari Topeng adalah pertunjukan tari tradisional yang menggabungkan gerakan dinamis dengan musik gamelan dan menceritakan kisah-kisah rakyat."
+            }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+        let answered = false;
+
+        function loadQuestion() {
+            const quizContainer = document.getElementById('quizContainer');
+            const question = quizData[currentQuestion];
+
+            let html = `
+                <div class="quiz-card">
+                    <div class="question-header">
+                        <span class="question-number">Soal ${currentQuestion + 1} dari ${quizData.length}</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: ${((currentQuestion + 1) / quizData.length) * 100}%"></div>
+                        </div>
+                    </div>
+                    <h2 class="question">${question.question}</h2>
+                    <div class="options">
+            `;
+
+            question.options.forEach((option, index) => {
+                html += `
+                    <button class="option-btn" data-index="${index}" onclick="selectAnswer(${index})">
+                        <span class="option-letter">${String.fromCharCode(65 + index)}</span>
+                        <span class="option-text">${option}</span>
+                    </button>
+                `;
+            });
+
+            html += `
+                    </div>
+                    <div class="explanation" id="explanation" style="display: none;">
+                        <p>${question.explanation}</p>
+                    </div>
+                    <div class="quiz-buttons">
+                        <button class="btn btn-secondary" onclick="prevQuestion()" ${currentQuestion === 0 ? 'disabled' : ''}>← Sebelumnya</button>
+                        <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()" style="display: none;">Lanjut →</button>
+                    </div>
+                </div>
+            `;
+
+            quizContainer.innerHTML = html;
+        }
+
+        function selectAnswer(index) {
+            if (answered) return;
+            
+            answered = true;
+            const question = quizData[currentQuestion];
+            const buttons = document.querySelectorAll('.option-btn');
+            
+            buttons[index].classList.add(index === question.correct ? 'correct' : 'wrong');
+            
+            if (index === question.correct) {
+                score++;
+                buttons[index].innerHTML += ' 🎉';
+            } else {
+                buttons[question.correct].classList.add('correct');
+                buttons[question.correct].innerHTML += ' ✓';
+                buttons[index].innerHTML += ' ✗';
+            }
+            
+            document.getElementById('explanation').style.display = 'block';
+            document.getElementById('nextBtn').style.display = 'block';
+            
+            buttons.forEach(btn => btn.disabled = true);
+        }
+
+        function nextQuestion() {
+            currentQuestion++;
+            answered = false;
+            
+            if (currentQuestion < quizData.length) {
+                loadQuestion();
+            } else {
+                showResult();
+            }
+        }
+
+        function prevQuestion() {
+            if (currentQuestion > 0) {
+                currentQuestion--;
+                answered = false;
+                loadQuestion();
+            }
+        }
+
+        function showResult() {
+            const percentage = (score / quizData.length) * 100;
+            let resultTitle, resultMessage;
+            
+            if (percentage === 100) {
+                resultTitle = '🏆 Sempurna!';
+                resultMessage = 'Selamat! Kamu menjawab semua soal dengan benar! Pengetahuanmu tentang budaya Malang sangat luar biasa!';
+            } else if (percentage >= 80) {
+                resultTitle = '🌟 Sangat Baik!';
+                resultMessage = 'Hasil yang sangat bagus! Kamu sudah memahami budaya Malang dengan baik.';
+            } else if (percentage >= 60) {
+                resultTitle = '👍 Baik!';
+                resultMessage = 'Hasil yang cukup baik! Terus tingkatkan pengetahuanmu tentang budaya Malang.';
+            } else {
+                resultTitle = '📚 Perlu Belajar Lebih Lanjut';
+                resultMessage = 'Jangan patah semangat! Coba jelajahi halaman eksplorasi budaya untuk belajar lebih banyak.';
+            }
+            
+            document.getElementById('resultTitle').textContent = resultTitle;
+            document.getElementById('finalScore').textContent = score;
+            document.getElementById('resultMessage').textContent = resultMessage;
+            document.getElementById('resultModal').style.display = 'block';
+        }
+
+        // Load first question
+        loadQuestion();
+    </script>
+</body>
+</html>
+EOF
+
+# <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pembuat - Heritage Explorer</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                🏛️ Malang Heritage
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="peta-budaya.html">Peta Budaya</a></li>
+                <li><a href="eksplorasi-budaya.html">Eksplorasi</a></li>
+                <li><a href="kuiz.html">Kuiz</a></li>
+                <li><a href="profil.html" class="active">Profil</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>👥 Tim Pembuat Proyek</h1>
+        <p>Mahasiswa Pendidikan Bahasa dan Sastra Indonesia</p>
+    </section>
+
+    <!-- Team Info Section -->
+    <section class="team-info">
+        <div class="info-card">
+            <h3>📚 Informasi Proyek</h3>
+            <ul>
+                <li><strong>Program Studi:</strong> Pendidikan Bahasa dan Sastra Indonesia</li>
+                <li><strong>Fakultas:</strong> Fakultas Ilmu Budaya</li>
+                <li><strong>Universitas:</strong> Universitas Brawijaya</li>
+                <li><strong>Tujuan Proyek:</strong> Literasi Digital dan Literasi Budaya</li>
+                <li><strong>Tahun:</strong> 2026</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h3>👨‍🏫 Pembimbing</h3>
+            <p><strong>Dr. Dra. Lilik Wahyuni, M.Pd</strong></p>
+            <p>Dosen Pembimbing Proyek Literasi Digital</p>
+        </div>
+    </section>
+
+    <!-- Team Members Section -->
+    <section class="team-section">
+        <h2>Tim Mahasiswa</h2>
+        <div class="team-grid">
+            <!-- Member 1 -->
+            <div class="team-member-card">
+                <div class="member-avatar">👩</div>
+                <h3>Vanessa Indah Nur Aleyya</h3>
+                <p class="member-id">245110700111015</p>
+                <p class="member-role">Koordinator Tim</p>
+                <div class="member-bio">
+                    <p>Mahasiswa pendidikan bahasa dan sastra Indonesia yang bersemangat dalam mengembangkan literasi digital dan budaya.</p>
+                </div>
+                <div class="member-hover-info">
+                    <p>Bertanggung jawab dalam koordinasi tim dan pengembangan konsep proyek</p>
+                </div>
+            </div>
+
+            <!-- Member 2 -->
+            <div class="team-member-card">
+                <div class="member-avatar">👩</div>
+                <h3>Dwi Rahayu</h3>
+                <p class="member-id">245110700111030</p>
+                <p class="member-role">Web Developer</p>
+                <div class="member-bio">
+                    <p>Pengembang web yang mendalami teknologi front-end untuk menciptakan pengalaman pengguna yang interaktif dan menarik.</p>
+                </div>
+                <div class="member-hover-info">
+                    <p>Mengembangkan antarmuka website dan fitur-fitur interaktif</p>
+                </div>
+            </div>
+
+            <!-- Member 3 -->
+            <div class="team-member-card">
+                <div class="member-avatar">👩</div>
+                <h3>Afnan Seniwati Dwi Shellywangi</h3>
+                <p class="member-id">245110700111033</p>
+                <p class="member-role">Content Creator</p>
+                <div class="member-bio">
+                    <p>Pengembang konten budaya yang ahli dalam penelitian dan penyajian informasi budaya Malang secara menarik.</p>
+                </div>
+                <div class="member-hover-info">
+                    <p>Meneliti dan mengembangkan konten budaya yang akurat dan menarik</p>
+                </div>
+            </div>
+
+            <!-- Member 4 -->
+            <div class="team-member-card">
+                <div class="member-avatar">👩</div>
+                <h3>Rosdiana Putri</h3>
+                <p class="member-id">245110701111001</p>
+                <p class="member-role">UI/UX Designer</p>
+                <div class="member-bio">
+                    <p>Desainer antarmuka yang kreatif dalam menciptakan visual yang menarik dan sesuai dengan tema budaya Malang.</p>
+                </div>
+                <div class="member-hover-info">
+                    <p>Merancang antarmuka visual dan pengalaman pengguna yang optimal</p>
+                </div>
+            </div>
+
+            <!-- Member 5 -->
+            <div class="team-member-card">
+                <div class="member-avatar">👩</div>
+                <h3>Harir Azka Ramadhani</h3>
+                <p class="member-id">245110701111002</p>
+                <p class="member-role">Quality Assurance</p>
+                <div class="member-bio">
+                    <p>Tim quality assurance yang memastikan website berjalan dengan sempurna dan memberikan pengalaman terbaik bagi pengguna.</p>
+                </div>
+                <div class="member-hover-info">
+                    <p>Melakukan pengujian dan memastikan kualitas website</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Goals Section -->
+    <section class="project-goals">
+        <h2>🎯 Tujuan Proyek</h2>
+        <div class="goals-grid">
+            <div class="goal-card">
+                <div class="goal-icon">📱</div>
+                <h3>Literasi Digital</h3>
+                <p>Meningkatkan keterampilan penggunaan teknologi digital dalam melestarikan dan mempromosikan budaya lokal.</p>
+            </div>
+            <div class="goal-card">
+                <div class="goal-icon">🎭</div>
+                <h3>Literasi Budaya</h3>
+                <p>Meningkatkan kesadaran dan pemahaman tentang warisan budaya Malang Raya di kalangan generasi muda.</p>
+            </div>
+            <div class="goal-card">
+                <div class="goal-icon">🌐</div>
+                <h3>Promosi Global</h3>
+                <p>Mempromosikan budaya Malang kepada audiens global melalui medium digital yang interaktif dan menarik.</p>
+            </div>
+            <div class="goal-card">
+                <div class="goal-icon">👥</div>
+                <h3>Engagement Komunitas</h3>
+                <p>Menciptakan platform interaktif yang melibatkan komunitas dalam melestarikan dan berbagi budaya Malang.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Malang Heritage Explorer. Semua hak dilindungi.</p>
+            <p>Universitas Brawijaya | Fakultas Ilmu Budaya | Pendidikan Bahasa dan Sastra Indonesia</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script>
+        // Add hover animation to team member cards
+        document.querySelectorAll('.team-member-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.classList.add('hovered');
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.classList.remove('hovered');
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+# 6. Add dan commit
+git add .
+git commit -m "Initial commit: Malang Heritage Explorer"
+
+# 7. Add remote (DWI RAHAYU DIKSASINDO 24)
+git remote add origin https://github.com/dwira1681-collab/malang-heritage-explorer.git
+
+# 8. Push ke GitHub
+git branch -M main
+git push -u origin main
